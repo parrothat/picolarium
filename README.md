@@ -1,7 +1,6 @@
+<img width="346" height="352" alt="picolarium_logo" src="https://github.com/user-attachments/assets/44477e94-b590-44f4-82ba-75524bb10bd1" />
+
 # Picolarium
-
-<img width="346" height="352" alt="picolarium_logo" src="https://github.com/user-attachments/assets/998fbf09-a5ea-4678-b9bb-8d6924f3ae86" />
-
 
 Lightweight planetarium for legacy Android devices.
 
