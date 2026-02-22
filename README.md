@@ -16,3 +16,8 @@ Android 4.1 – 9.0 (API 16–28)
 - ~30 celestial objects
 
 - Optimized for 512–768 MB RAM
+
+
+## Warning
+
+I would recommend opening the project in Android Studio
