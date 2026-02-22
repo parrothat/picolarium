@@ -1,2 +1,15 @@
-# picolarium
-Picolarium a small and open-source planetarium made for legacy Android devices
+# Picolarium
+
+Lightweight planetarium for legacy Android devices.
+
+## Supported
+Android 4.1 – 9.0 (API 16–28)
+
+## Tested on
+- Samsung Core Plus (SM-G350)
+- Pixel 7 Pro (VM)
+
+## Features
+- Offline database
+- ~30 celestial objects
+- Optimized for 512–768 MB RAM
